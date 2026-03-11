@@ -1,0 +1,16 @@
+{
+  "name": "ewa-backend",
+  "version": "1.0.0",
+  "description": "Earned Wage Access Backend - PhonePe Assignment",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "Ajay-Kr",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  }
+}

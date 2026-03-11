@@ -1,0 +1,9 @@
+const MAX_WITHDRAWALS_PER_MONTH = 3;
+const STANDARD_DEDUCTION_RATE = 0.10;
+const PORT = process.env.PORT || 3000;
+
+module.exports = {
+  MAX_WITHDRAWALS_PER_MONTH,
+  STANDARD_DEDUCTION_RATE,
+  PORT,
+};
